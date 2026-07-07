@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Dashboard Tugas</title>
+
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.json">
+
+  <!-- FONT CALIBRI -->
+  <style>
+    body {
+      font-family: Calibri, sans-serif;
+    }
+  </style>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FULLCALENDAR -->
+  <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div id="offline-banner">Tidak ada koneksi internet</div>
+
+<h1>📊 Dashboard Tugas</h1>
+
+<!-- FORM -->
+<div class="card">
+
+  <input id="namaTugas" placeholder="Nama Tugas">
+  <input type="date" id="tanggalTugas">
+
+  <select id="statusTugas">
+    <option value="Belum">Belum</option>
+    <option value="Selesai">Selesai</option>
+  </select>
+
+  <button onclick="tambahTugas()">Tambah</button>
+
+</div>
+
+<!-- KALENDER -->
+<div class="card">
+  <h2>📅 Kalender</h2>
+  <div id="calendar"></div>
+</div>
+
+<!-- LIST -->
+<div class="card">
+  <h2>📋 Daftar Tugas</h2>
+  <ul id="listTugas"></ul>
+</div>
+
+<!-- GRAFIK -->
+<div class="card kecil">
+  <h2>📊 Statistik Mingguan</h2>
+  <canvas id="grafik"></canvas>
+</div>
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
